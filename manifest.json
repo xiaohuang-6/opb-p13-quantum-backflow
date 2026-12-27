@@ -1,0 +1,41 @@
+{
+  "problem": "OPB-P13-quantum-backflow-bound-v2",
+  "certified_upper": "0.038450567",
+  "witness_sha256": "bc72da4e74d1c1d1f9945eeaabf97d27fcdca858e3a5a0922e38a5d5f693c7cc",
+  "num_angles": 72,
+  "receipts": [
+    {
+      "path": "receipts/receipt_primary.json",
+      "verifier": "verify_exact_final.py"
+    },
+    {
+      "path": "receipts/receipt_cfg2.json",
+      "verifier": "verify_exact_final.py"
+    },
+    {
+      "path": "receipts/receipt_independent_ray.json",
+      "verifier": "verify_independent_ray_final.py"
+    }
+  ],
+  "files": {
+    "PROOF.md": "c474f34986fbc31c7b1ac50dd8bbdedff7df76d2cfdc71bbd4cffd728f4475b4",
+    "README.md": "fa80c57244afa65db9aafd90030c275a7d5ca490f95047d6f4b5a992b149223c",
+    "build_trace.py": "3e487b49262a3eec356bea4609fd08cca22b2cd6bbfbec98111d660f9b304c1b",
+    "crosscheck_v2.py": "ade7f6b1457e616b692af7979655cf559e4ed36355fb6ef793d3c4952fe0f473",
+    "receipts/receipt_cfg2.json": "038dd73ddd8cd422b66eb90bc61c0b58710b4d3461a64204e82d9b3e6738e737",
+    "receipts/receipt_independent_ray.json": "6d22b79ee5b19a9a81244d50f93a03836d074b2fff1ac5dc328ef0735175dc89",
+    "receipts/receipt_primary.json": "ad398170e5f28367f03aef7fbdb6aa59df2be34cd42d55c24f9d66ed036dd776",
+    "receipts/symbol_crosscheck.json": "79f5dbec57e61b83c7d5dbde82f4a674dd74765170382a972407b79d3a642782",
+    "src/fast_polish.py": "99f8604dbc7f714985a542c2fb011a34accd8e5e12ede382771e8359491fd5c7",
+    "src/par_remez_v4.py": "21e764d99a1a165583f23a96cee8f823a7f3f59cab55fd7f3a47206262459308",
+    "src/par_remez_v6.py": "d9e86fb37fb7127cf4be851b19b0909a5fd9270761e4f63fff639907b72f5d98",
+    "src/push_ultra_v2.py": "239b061140c1ea45324d187056db5768a0830c8b4ada22c351981ba5e7a50bb3",
+    "src/robust_sip_567.py": "04d312e19b9a0563174b2f621ac00b59fe1caa2072ff3e926c9ac187cd8e9010",
+    "tamper_tests.py": "0cdee68edf7d43c8e641ac5b21ea7b4d581764c27281b159c4b1f22f13a00cb5",
+    "trace/events.jsonl": "fb1ac8173a6863998843b1beb8579a7f70796c16080a7a2d3ceec950816af5b7",
+    "verify_bundle.py": "9b903de4eea0394191e9edf0f1bfcb7faaaaf13d82f45df7bd59a31bdba9d5cc",
+    "verify_exact_final.py": "68ecb253a438d9d32545f9cef3e5c87892c5bab690f3ea3fa9624689cc549965",
+    "verify_independent_ray_final.py": "390f6fbbb9f071c67ae704831b99f8d4561425ca7bf87e911a1f18aa74663cf4",
+    "witness.json": "bc72da4e74d1c1d1f9945eeaabf97d27fcdca858e3a5a0922e38a5d5f693c7cc"
+  }
+}
